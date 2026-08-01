@@ -1,0 +1,4 @@
+# Source originals (large) — site uses compressed photos/
+/image.jpg
+/image\#*.jpg
+.DS_Store
